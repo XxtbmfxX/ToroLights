@@ -1,0 +1,16 @@
+[Unit]
+Description=ToroLights server
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=torolights
+StateDirectory=torolights
+StateDirectoryMode=0700
+ExecStart=/usr/local/bin/torolights-server run --listen 0.0.0.0:7420
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

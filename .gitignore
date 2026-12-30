@@ -1,0 +1,25 @@
+/target/
+node_modules/
+/app/dist/
+/dist/
+.kotlin/
+*.apk
+*.aab
+
+# Secrets: Tuya keys and local configuration never enter Git
+devices.json
+tinytuya.json
+tuya-raw.json
+snapshot.json
+secrets.toml*
+secrets.lock
+*.keystore
+*.jks
+keystore.properties
+.env*
+
+.atl/
+.codegraph/
+.claude/settings.local.json
+
+*.tsbuildinfo

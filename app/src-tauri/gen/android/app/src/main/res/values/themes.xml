@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.torolights" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Shown while the interface loads -->
+        <item name="android:windowBackground">#0B0912</item>
+    </style>
+</resources>
